@@ -5,8 +5,12 @@ app.config['DEBUG'] = True
 
 
 @app.route('/')
-def hello():
+def index():
     return render_template("index.html")
+
+@app.route('/form')
+def form():
+    return render_template("form.hmtl")
 
 
 @app.route('/thanks')

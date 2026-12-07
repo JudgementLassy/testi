@@ -6,6 +6,11 @@
       <title>Thank You Note</title>
    </head>
    <body>
+        <nav>
+            <a href="{{ url_for('index') }}">home</a>
+            <a href="{{ url_for('thanks') }}">Page 1</a>
+            <a href="{{ url_for('form') }}">Page 2</a>
+        </nav>
       <section style="font-size: 18pt;">
             <p>Dear {{name}},</p>
             <p>
