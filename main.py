@@ -10,7 +10,7 @@ def index():
 
 @app.route('/form')
 def form():
-    return render_template("form.hmtl")
+    return render_template("form.html")
 
 
 @app.route('/thanks')
